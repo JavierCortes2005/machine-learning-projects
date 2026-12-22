@@ -1,12 +1,12 @@
-# Proyecto 01: Predicción de precios de viviendas
+# Project 01: House Price Prediction
 
-## Descripción
+## Description
 
-Proyecto de Machine Learning desarrollado con Python para predecir el valor mediano de las viviendas de diferentes distritos de California utilizando el dataset California Housing de Scikit-learn.
+Machine Learning project developed with Python to predict the median house values of different districts in California using the California Housing dataset from Scikit-learn.
 
-El proyecto aplica técnicas de análisis exploratorio de datos, preparación de variables, entrenamiento y evaluación de modelos de regresión.
+The project applies exploratory data analysis, feature preparation, model training, and regression model evaluation techniques.
 
-## Tecnologías utilizadas
+## Technologies Used
 
 - Python
 - Pandas
@@ -17,34 +17,38 @@ El proyecto aplica técnicas de análisis exploratorio de datos, preparación de
 
 ## Dataset
 
-California Housing Dataset, disponible mediante Scikit-learn.
+California Housing Dataset, available through Scikit-learn.
 
-Contiene 20.640 observaciones y 8 variables predictoras, además de la variable objetivo.
+It contains 20,640 observations and 8 predictive features, in addition to the target variable.
 
-## Progreso del proyecto
+## Project Progress
 
-- [x] Carga del dataset.
-- [x] Exploración inicial de los datos.
-- [x] Comprobación de valores ausentes.
-- [x] Análisis inicial de valores atípicos.
-- [x] Separación de variables predictoras y objetivo.
-- [x] División en entrenamiento y prueba.
-- [x] Entrenamiento de Regresión Lineal.
-- [x] Evaluación de Regresión Lineal.
-- [ ] Entrenamiento de Random Forest.
-- [ ] Comparación de modelos.
-- [ ] Conclusiones finales.
+- [x] Dataset loading.
+- [x] Initial data exploration.
+- [x] Missing values detection.
+- [x] Initial outlier analysis.
+- [x] Separation of predictive features and target variable.
+- [x] Training and test data split.
+- [x] Linear Regression model training.
+- [x] Linear Regression model evaluation.
+- [ ] Random Forest model training.
+- [ ] Model comparison.
+- [ ] Final conclusions.
 
-## Resultados iniciales: Regresión Lineal
+## Initial Results: Linear Regression
 
-| Métrica | Resultado |
+| **Metric** | **Result** |
 |---|---:|
 | MAE | 0.5332 |
 | MSE | 0.5559 |
 | RMSE | 0.7456 |
 | R² | 0.5758 |
 
-El modelo explica aproximadamente el 57,58 % de la variabilidad de los valores objetivo en el conjunto de prueba.
+The model explains approximately 57.58% of the variance in the target values on the test set.
+
+## Status
+
+In progress. Currently working on comparing different regression algorithms.
 
 ## Estado
 
