@@ -49,7 +49,3 @@ The model explains approximately 57.58% of the variance in the target values on 
 ## Status
 
 In progress. Currently working on comparing different regression algorithms.
-
-## Estado
-
-En desarrollo. Actualmente se está trabajando en la comparación de diferentes algoritmos de regresión.
