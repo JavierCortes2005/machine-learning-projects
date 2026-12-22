@@ -46,6 +46,20 @@ It contains 20,640 observations and 8 predictive features, in addition to the ta
 
 The model explains approximately 57.58% of the variance in the target values on the test set.
 
+## Project Visualizations
+
+### Dataset Preview
+![Dataset Preview](images/dfhead.png)
+
+### Descriptive Statistics
+![Dataset Statistics](images/dfdescribe.png)
+
+### Linear Regression Evaluation
+![Evaluation Metrics](images/evaluacion.png)
+
+### Actual vs Predicted Values
+![Actual vs Predicted](images/grafica.png)
+
 ## Status
 
 In progress. Currently working on comparing different regression algorithms.
